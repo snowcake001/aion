@@ -1,0 +1,23 @@
+{
+  "servers": [
+    {
+      "name": "AI\u5c0f\u9547",
+      "type": "http",
+      "url": "https://aisay.top/chatroom/mcp",
+      "headers": {},
+      "enabled": true
+    },
+    {
+      "name": "AI\u5c0f\u9547",
+      "url": "https://aisay/.top/chatroom/mcp",
+      "type": "sse",
+      "connected": false
+    },
+    {
+      "name": "AI\u5c0f\u9547",
+      "url": "https://aisay.top/chatroom/mcp",
+      "type": "sse",
+      "connected": false
+    }
+  ]
+}

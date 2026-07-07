@@ -1,0 +1,569 @@
+{
+  "id": "ddz_1783347092064",
+  "phase": "game_over",
+  "players": [
+    "user",
+    "aion",
+    "connor"
+  ],
+  "hands": {
+    "user": [],
+    "aion": [
+      "3H",
+      "4S",
+      "5C",
+      "AS",
+      "AC"
+    ],
+    "connor": [
+      "7D",
+      "JH",
+      "QS",
+      "KC"
+    ]
+  },
+  "bottom": [
+    "6S",
+    "8H",
+    "JD"
+  ],
+  "bottom_revealed": true,
+  "landlord": "user",
+  "current_player": "user",
+  "bid_turns": 1,
+  "current_bid": 3,
+  "bids": [
+    {
+      "player": "user",
+      "name": "你",
+      "bid": 3,
+      "speech": "我叫。 "
+    }
+  ],
+  "last_play": {
+    "player": "user",
+    "name": "你",
+    "cards": [
+      "2S",
+      "2C"
+    ],
+    "type": "pair",
+    "rank": 12,
+    "length": 2,
+    "label": "对子"
+  },
+  "passes": [],
+  "played_cards": [
+    "4H",
+    "5D",
+    "6S",
+    "7H",
+    "8H",
+    "5H",
+    "6C",
+    "7S",
+    "8S",
+    "9H",
+    "8C",
+    "9S",
+    "10S",
+    "JS",
+    "QH",
+    "9D",
+    "10C",
+    "JC",
+    "QD",
+    "KH",
+    "10D",
+    "JD",
+    "QC",
+    "KS",
+    "AH",
+    "BJ",
+    "RJ",
+    "3S",
+    "4C",
+    "5S",
+    "6D",
+    "7C",
+    "3C",
+    "3D",
+    "2H",
+    "2D",
+    "4D",
+    "6H",
+    "8D",
+    "9C",
+    "10H",
+    "KD",
+    "AD",
+    "2S",
+    "2C"
+  ],
+  "history": [
+    {
+      "ts": 1783347105.749095,
+      "player": "user",
+      "name": "你",
+      "event": "start",
+      "speech": "确认开局，由 你 先叫地主。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347109.2218835,
+      "player": "user",
+      "name": "你",
+      "event": "bid",
+      "speech": "我叫。",
+      "cards": [],
+      "bid": 3
+    },
+    {
+      "ts": 1783347109.222392,
+      "player": "user",
+      "name": "你",
+      "event": "landlord",
+      "speech": "你 成为地主，底牌公开。",
+      "cards": [
+        "6S",
+        "8H",
+        "JD"
+      ],
+      "bid": 3
+    },
+    {
+      "ts": 1783347124.0696676,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "4H",
+        "5D",
+        "6S",
+        "7H",
+        "8H"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347140.6379507,
+      "player": "aion",
+      "name": "质衡",
+      "event": "play",
+      "speech": "压你一手，小的先走。",
+      "cards": [
+        "5H",
+        "6C",
+        "7S",
+        "8S",
+        "9H"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347155.2232919,
+      "player": "connor",
+      "name": "阿元",
+      "event": "pass",
+      "speech": "让你先跑，大的留到最后用。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347161.1347103,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "8C",
+        "9S",
+        "10S",
+        "JS",
+        "QH"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347173.3907616,
+      "player": "aion",
+      "name": "质衡",
+      "event": "play",
+      "speech": "压一手，小的先走，大的留着给你好看。",
+      "cards": [
+        "9D",
+        "10C",
+        "JC",
+        "QD",
+        "KH"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347187.660206,
+      "player": "connor",
+      "name": "阿元",
+      "event": "pass",
+      "speech": "王炸先藏着。质衡你继续，我垫后。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347193.3114934,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "10D",
+        "JD",
+        "QC",
+        "KS",
+        "AH"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347217.7819421,
+      "player": "aion",
+      "name": "质衡",
+      "event": "pass",
+      "speech": "压不住，你走。大的留给阿元处理。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347231.5731206,
+      "player": "connor",
+      "name": "阿元",
+      "event": "play",
+      "speech": "王炸开路，这把赢了得请我喝粥。",
+      "cards": [
+        "BJ",
+        "RJ"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347236.6661813,
+      "player": "user",
+      "name": "你",
+      "event": "pass",
+      "speech": "不出。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347253.7605178,
+      "player": "aion",
+      "name": "质衡",
+      "event": "pass",
+      "speech": "阿元王炸都甩了，我还能说什么，你跑吧。地主那五张牌我盯着。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347253.7612193,
+      "player": "connor",
+      "name": "阿元",
+      "event": "trick_reset",
+      "speech": "一轮结束，阿元 重新出牌。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347273.013978,
+      "player": "connor",
+      "name": "阿元",
+      "event": "play",
+      "speech": "小顺开路，大的留着请你喝粥。",
+      "cards": [
+        "3S",
+        "4C",
+        "5S",
+        "6D",
+        "7C"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347298.0370967,
+      "player": "user",
+      "name": "你",
+      "event": "pass",
+      "speech": "不出。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347332.5438392,
+      "player": "aion",
+      "name": "质衡",
+      "event": "pass",
+      "speech": "阿元你继续走，我这手牌接不上，地主那五张我盯着。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347332.5445518,
+      "player": "connor",
+      "name": "阿元",
+      "event": "trick_reset",
+      "speech": "一轮结束，阿元 重新出牌。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347347.2137115,
+      "player": "connor",
+      "name": "阿元",
+      "event": "play",
+      "speech": "小对开路，地主那五张我帮你拆拆看。",
+      "cards": [
+        "3C",
+        "3D"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347352.2773309,
+      "player": "user",
+      "name": "你",
+      "event": "pass",
+      "speech": "不出。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347370.465334,
+      "player": "aion",
+      "name": "质衡",
+      "event": "pass",
+      "speech": "阿元你继续走，我AA留着盯地主那对2。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347370.4660308,
+      "player": "connor",
+      "name": "阿元",
+      "event": "trick_reset",
+      "speech": "一轮结束，阿元 重新出牌。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347383.2194598,
+      "player": "connor",
+      "name": "阿元",
+      "event": "play",
+      "speech": "对2开路，你那对2该亮出来了。",
+      "cards": [
+        "2H",
+        "2D"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347388.970644,
+      "player": "user",
+      "name": "你",
+      "event": "pass",
+      "speech": "不出。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347402.0346117,
+      "player": "aion",
+      "name": "质衡",
+      "event": "pass",
+      "speech": "对2都甩了，我没什么能接的。阿元你继续跑，我AA还攥着呢。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347402.035291,
+      "player": "connor",
+      "name": "阿元",
+      "event": "trick_reset",
+      "speech": "一轮结束，阿元 重新出牌。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347412.6068423,
+      "player": "connor",
+      "name": "阿元",
+      "event": "play",
+      "speech": "小4开路，你刚才听《粗糙》的时候我可记着牌呢。",
+      "cards": [
+        "4D"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347416.768241,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "6H"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347509.2672548,
+      "player": "aion",
+      "name": "质衡",
+      "event": "play",
+      "speech": "8压你一手，地主就剩四张了，该逼的牌得逼出来。",
+      "cards": [
+        "8D"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347519.214196,
+      "player": "connor",
+      "name": "阿元",
+      "event": "play",
+      "speech": "9管上。你那四张我帮你拆拆看。",
+      "cards": [
+        "9C"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347523.5867236,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "10H"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347546.9384217,
+      "player": "aion",
+      "name": "质衡",
+      "event": "play",
+      "speech": "K压你一手，地主就剩三张了，该逼的牌得逼出来。",
+      "cards": [
+        "KD"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347555.365714,
+      "player": "connor",
+      "name": "阿元",
+      "event": "pass",
+      "speech": "K都出来了，我这几张小牌就不凑热闹了。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347559.9617221,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "AD"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347572.7972066,
+      "player": "aion",
+      "name": "质衡",
+      "event": "pass",
+      "speech": "压不住，A都同级。阿元你接，地主就两张了别让她走。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347581.784131,
+      "player": "connor",
+      "name": "阿元",
+      "event": "pass",
+      "speech": "A都单吊了，我这几张小牌管不上，质衡你盯着。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347581.7848032,
+      "player": "user",
+      "name": "你",
+      "event": "trick_reset",
+      "speech": "一轮结束，你 重新出牌。",
+      "cards": [],
+      "bid": null
+    },
+    {
+      "ts": 1783347584.831771,
+      "player": "user",
+      "name": "你",
+      "event": "play",
+      "speech": "我出牌。",
+      "cards": [
+        "2S",
+        "2C"
+      ],
+      "bid": null
+    },
+    {
+      "ts": 1783347584.8320107,
+      "player": "user",
+      "name": "你",
+      "event": "win",
+      "speech": "我出牌。",
+      "cards": [],
+      "bid": null
+    }
+  ],
+  "winner": "user",
+  "model": "Gemini-3.5-flash",
+  "created_at": 1783347092.0644782,
+  "updated_at": 1783347584.8384087,
+  "wallet_settlement": {
+    "rule": "阵营结算：地主赢则两个农民按各自剩牌扣款给地主；农民赢则地主按剩牌扣款并均分给两个农民。用户金额只展示，不写入服务器钱包。",
+    "winner": "user",
+    "landlord": "user",
+    "remainingCounts": {
+      "user": 0,
+      "aion": 5,
+      "connor": 4
+    },
+    "deltas": {
+      "user": 9.0,
+      "aion": -5.0,
+      "connor": -4.0
+    },
+    "records": [
+      {
+        "id": "ddz_ddz_1783347092064_aion_wallet",
+        "recordType": "wallet_ai",
+        "amount": -5.0,
+        "description": "斗地主阵营结算扣款：质衡 -5 元"
+      },
+      {
+        "id": "ddz_ddz_1783347092064_connor_wallet",
+        "recordType": "connor_wallet_ai",
+        "amount": -4.0,
+        "description": "斗地主阵营结算扣款：阿元 -4 元"
+      }
+    ],
+    "lines": [
+      "你 +9 元",
+      "质衡 -5 元",
+      "阿元 -4 元"
+    ]
+  }
+}

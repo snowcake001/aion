@@ -1,0 +1,51 @@
+{
+  "gemini_key": "",
+  "siliconflow_key": "sk-thbwwlpasvtemidjdxlfvhraedhdjzmrgxomfomdbszounqg",
+  "gemini_free_key": "",
+  "aipro_key": "",
+  "temperature": 0.9,
+  "sentinel_base_url": "https://api.siliconflow.cn",
+  "sentinel_api_key": "sk-orckmhkideemsijisplywxmqdkcalrqrckgzkywhqktfnhbi",
+  "sentinel_model": "Qwen/Qwen3.6-35B-A3B",
+  "embedding_base_url": "https://api.siliconflow.cn",
+  "embedding_api_key": "sk-orckmhkideemsijisplywxmqdkcalrqrckgzkywhqktfnhbi",
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "luckin_mcp_enabled": false,
+  "luckin_mcp_token": "",
+  "luckin_default_longitude": "",
+  "luckin_default_latitude": "",
+  "luckin_default_shop_keyword": "",
+  "custom_model_routes": [
+    {
+      "id": "custom_route_1782627130449_8e0bdb",
+      "name": "gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "api_key": "AQ.Ab8RN6J0Psl1kfbCVsR0uOQuJJXHD-p798t8E8lTv3J0MavpIA",
+      "models": [
+        {
+          "key": "Gemini 2.5 Flash",
+          "model": "gemini-2.5-flash",
+          "vision": true
+        }
+      ]
+    },
+    {
+      "id": "custom_route_1782637783509_f2f5b1",
+      "name": "deepseek-v4-pro",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "sk-d7fa750213e94deeb598e12302c31c96",
+      "models": [
+        {
+          "key": "deepseek-v4-pro",
+          "model": "deepseek-v4-pro",
+          "vision": true
+        }
+      ]
+    }
+  ],
+  "netease_music_u": "006274747140F82D588D04FF084BCFB8E10AE359B734D0F903CDA90DCE73B18339CB1382E6FB93CBC2BC7E336CDD84E43EEF082695F6064FD0CBD2C8DF65D1995F7B7D0F41F7977007FCE0A2E583013505026B93EDDECF7DC10EECC12EC34D45EF6B477181F57D3577F66181A8562EDFA600042C4E696EC5618218AB1369D070B2E9DAAE6C6C206E9968CD0EFC17BF8A651D5FB22D67C4865E37DAB66E9CDAF2C84071B56D133D10352199A79C81A1297CBEC98BA931D03A9B6218A228D6BFE03B861CF41A3164868A5C710E63279E445917138822CC4BF46E8AD6A77A8067DC18BB1358FA61DC4B6DC970ED0CFCA205C9DE8A758A96394A9F9BD7B46837D855855BA7F3886F0D0FC2EC95F95486A1BFBC83F18EA60D7191C8D8EBB22AEB9D63EA2EB251B314D133B343DD36B5102E576A13A96B821DD0133A323814A2D54F6069C681ACF6DC49624503F5BCA58976EE68CB79373B53A29ECFE16762DCA151BDA3423EE337535D9BD99887FBC6EF43C4743914ED1B7470CFD8103C9ACC0E410D18F8E15261092B162751C7374EC5EFC6A2",
+  "health_share_enabled": true,
+  "image_gen_enabled": true,
+  "song_gen_enabled": true,
+  "gemini_cli_tools_enabled": true
+}
