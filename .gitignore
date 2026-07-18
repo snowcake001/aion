@@ -1,1 +1,92 @@
-data/settings.json
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+aion-chat/.env
+venv/
+*.egg-info/
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── 用户数据（含隐私信息，不应上传） ──
+aion-chat/data/chat.db
+aion-chat/data/settings.json
+aion-chat/data/worldbook.json
+aion-chat/data/chat_status.json
+aion-chat/data/digest_anchor.json
+aion-chat/data/cam_config.json
+aion-chat/data/location_config.json
+aion-chat/data/location_status.json
+aion-chat/data/chats/*.md
+aion-chat/data/chats/_index.json
+aion-chat/data/monitor_logs/*.jsonl
+aion-chat/data/activity_logs/*.jsonl
+aion-chat/data/screenshots/*
+aion-chat/data/uploads/*
+aion-chat/data/tts_cache/*
+aion-chat/data/aion.db
+aion-chat/data/theater_personas.json
+aion-chat/data/fund_config.json
+aion-chat/data/fund_cache.json
+aion-chat/data/chatroom_config.json
+aion-chat/data/chatroom_images/
+aion-chat/data/mcp_servers.json
+aion-chat/data/home_assistant_mcp.json
+aion-chat/data/home_assistant_aliases.json
+aion-chat/data/homeassistant-config/
+aion-chat/data/wallpaper_config.json
+aion-chat/data/ghost_forest/*.json
+aion-chat/data/books/
+aion-chat/data/cert.pem
+aion-chat/data/key.pem
+aion-chat/data/tmp/
+
+# ── Connor-Codex 用户数据 ──
+Connor-Codex/messages.jsonl
+Connor-Codex/persona.md
+Connor-Codex/auto-responder-state.json
+Connor-Codex/uploads/
+Connor-Codex/node_modules/
+Connor-Codex/package-lock.json
+Connor-Codex/*.log
+
+# ── 保留空文件夹的 .gitkeep ──
+!aion-chat/data/chats/.gitkeep
+!aion-chat/data/monitor_logs/.gitkeep
+!aion-chat/data/activity_logs/.gitkeep
+!aion-chat/data/screenshots/.gitkeep
+!aion-chat/data/uploads/.gitkeep
+!aion-chat/data/tts_cache/.gitkeep
+
+# ── 独立 Demo / 测试项目（不属于主程序） ──
+Active/
+LittleToy/
+语音唤醒/
+火山引擎TTSdemo/
+
+# ── 个人文件（不应上传） ──
+自己看的存档.txt
+MW_RAG_Backup_*.json
+import_mw_rag.py
+fix_schedules.py
+
+# ── Android 构建产物 ──
+AionApp/app/build/
+AionApp/.gradle/
+AionApp/build/
+AionApp/local.properties
+*.apk
+*.aab
+
+# ── 其他 ──
+*.mp3
+!public/*.mp3
+!public/**/*.mp3
+!public/card/
+!public/card/**
+*.log
+.DS_Store
+Thumbs.db
